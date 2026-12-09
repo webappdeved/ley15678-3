@@ -26,6 +26,23 @@ El sistema evalúa dos condiciones principales mediante estructuras condicionale
    * **SÍ (`True`):** Se canaliza la situación por administración.
    * **NO (`False`):** **[RESTRICCIÓN LEY 15.678]** El celular debe permanecer guardado en la mochila.
 
+## 📁 Estructura del Repositorio Obligatoria
+El espacio de trabajo mantiene estrictamente la organización jerárquica de archivos solicitada en la guía de evaluación:
+
+```text
+/ley15678/
+├── .gitattributes          # Normalización de finales de línea
+├── .gitignore              # Exclusiones de binarios (.exe, *.out, .vscode/)
+├── LICENSE                 # Licencia MIT Escolar
+├── README.md               # Portada del proyecto con integrantes (Este archivo)
+├── docs/                   # Entregables y documentación técnica
+│   ├── InformeEEST1_LPR2026_ACT07_G03_Informe_v1.0.0.pdf   # Informe APA v7
+├── src/                    # Código fuente compilable
+│   ├── ley_celulares.py            # Código principal  en python
+└── capturas/               # Evidencias de ejecución obligatorias (.png)
+    ├── muestra_consola.png  # Captura del menú y partida en consola
+```
+
 ### Ejemplo de salida en consola
 ```text
 ====================================================
